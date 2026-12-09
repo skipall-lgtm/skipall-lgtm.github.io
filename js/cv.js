@@ -18,5 +18,5 @@ const create = (str, text='', parent='') => {
   if (parent) parent.append(el);
   return el;
 }
-const contents = create('div.container#container', null, $('body');
+const contents = create('div.container#container', null, $('body'));
 const judul = create('h2', 'Cv saya.html', contents);
