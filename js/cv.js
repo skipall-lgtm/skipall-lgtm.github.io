@@ -9,7 +9,7 @@ const create = (str, text='', parent='') => {
   const parts = str.split(/(?=[#.])/);
   const tags = !parts[0].startsWith('#') && !parts[0].stratsWith('.');
   const [tag, ...attrs] = tags ? parts : ['div', ...parts];
-  const el = document.createElemet(tag);
+  const el = document.createElement(tag);
   attrs.forEach(attr =>{
     if (attr.startsWith('#') el.id = attr.slice(1);
     if (attr.startsWith('.') el.classList.add(attr.slice(1));
