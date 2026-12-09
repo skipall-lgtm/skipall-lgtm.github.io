@@ -1,0 +1,15 @@
+:root {
+  --font: 0.6875rem; /* setara 11sp */ --font-title: 1.2rem; --font-user: 0.6rem;
+  color-scheme: light; --brand: #7a2a10; --bg: #f5f1ec; --paper: #fffcf9; --soft: #f5ede5; --line: #e6ddd3; --text: #3a2c25; --muted: #8c7a6b;
+}
+* { box-sizing: border-box; margin: 0; }
+
+/* body: padding 8px auto, overflow hidden */
+html, body { height: 100%; overflow: hidden; }
+body { padding: 8px max(8px, env(safe-area-inset-right, 0px)) 8px max(8px, env(safe-area-inset-left, 0px)); background: var(--bg); color: var(--text); font: var(--font) system-ui, sans-serif; }
+
+/* content */
+.content {
+  display: flex; flex-direction: column; height: 100%; width: 100%; max-width: 1200px; margin: 0 auto;
+  overflow: hidden; background: var(--paper); border: 1px solid var(--line); border-radius: 24px;
+}
