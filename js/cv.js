@@ -5,7 +5,7 @@ const $ = (x) => {
   }
   return document.querySelectorAll(x);
 };
-const create = (str, text = '', parent = '') => {
+const create = (str, text = '', parent = '', props = {}) => {
   const parts = str.split(/(?=[#.])/);
   const tags = !parts[0].startsWith('#') && !parts[0].startsWith('.');
   const [tag, ...attrs] = tags ? parts : ['div', ...parts];
@@ -13,6 +13,9 @@ const create = (str, text = '', parent = '') => {
   attrs.forEach((attr) => {
     if (attr.startsWith('#')) el.id = attr.slice(1);
     if (attr.startsWith('.')) el.classList.add(attr.slice(1));
+  });
+  Object.entries(props).forEach(([nama, nilai]) => {
+    el.setAttribute(nama, nilai);
   });
   if (text !==null && text !== '') el.append(text);
   if (parent) {
@@ -30,7 +33,7 @@ const biodata = [
   ['Agama','Islam'],
   ['No Handphone', '087785097926']
 ];
-const box = create('div.biodata','',content);
+const box = create('div.biodata','',contents);
 biodata.forEach(([label, nilai]) => {
   create('span',label, box);
   create('span',' : '+ nilai, box);
