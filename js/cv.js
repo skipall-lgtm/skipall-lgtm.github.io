@@ -38,3 +38,4 @@ biodata.forEach(([label, nilai]) => {
   create('span',label, box);
   create('span',' : '+ nilai, box);
 });
+const a = create('a','google',contents,{src: 'google.com'});
