@@ -14,4 +14,14 @@ body { padding: 8px max(8px, env(safe-area-inset-right, 0px)) 8px max(8px, env(s
   overflow: hidden; background: var(--paper); border: 1px solid var(--line); border-radius: 5px; padding:8px;
 }
 .biodata { display: grid; grid-template-columns: max-content 1fr; column-gap: 2ch; row-gap: 1ch; font-size: var(--font); }
+.header { flex-shrink: 0; border-bottom: 1px solid var(--line); }
+.topbar { display: flex; align-items: center; gap: 12px; padding: 14px 16px 6px; }
+.logo { font-size: 24px; background: var(--soft); border-radius: 14px; }
+.heading { flex: 1; min-width: 0; }
+.title {
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  font: italic 700 var(--font-title) Georgia, 'Times New Roman';
+  color: var(--brand); -webkit-text-stroke: 0.8px;
+}
+.subtitle { font: italic var(--font) Georgia, 'Times New Roman'; color: var(--muted); }
 .foto-bg { width: 48px; height: 48px; flex-shrink: 0; border-radius: 50%;background: url('../assets/foto.jpg') top center/ cover no-repeat; }
