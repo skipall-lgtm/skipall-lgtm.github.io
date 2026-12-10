@@ -23,3 +23,15 @@ const create = (str, text = '', parent = '') => {
 };
 const contents = create('div.content#content', null, $('body'));
 const judul = create('h2', 'Cv saya.html', contents);
+const biodata = [
+  ['Nama','Yudi'],
+  ['Alamat','Kp Tangsi RT 01/01 Mancak'],
+  ['Tenpat/Tgl lahir', 'Sukabumi 11-08-1988'],
+  ['Agama','Islam'],
+  ['No Handphone', '087785097926']
+];
+const box = create('div.biodata','',content);
+biodata.forEach(([label, nilai]) => {
+  create('span',label, box);
+  create('span',' : '+ nilai, box);
+});
