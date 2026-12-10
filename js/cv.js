@@ -28,7 +28,7 @@ const contents = create('div.content#content', null, $('body'));
 const header = create('div.header','',contents);
 const topBar = create('div.topbar','',header);
 const logo = create('div.logo','',topBar);
-create('div.foto-bg','', logo, {alt: 'photo profile'} );
+create('div.foto-bg','', logo, {role: 'img','aria-label': 'Photo profile'} );
 const biodata = [
   ['Nama','Yudi'],
   ['Alamat','Kp Tangsi RT 01/01 Mancak'],
