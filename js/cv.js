@@ -22,5 +22,4 @@ const create = (str, text = '', parent = '') => {
   return el;
 };
 const contents = create('div.content#content', null, $('body'));
-const bungkus = create('div.container', null, contents);
-const isi = create('h2', 'Cv saya.html', bungkus);
+const judul = create('h2', 'Cv saya.html', contents);
