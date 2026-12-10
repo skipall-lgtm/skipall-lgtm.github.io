@@ -25,7 +25,10 @@ const create = (str, text = '', parent = '', props = {}) => {
   return el;
 };
 const contents = create('div.content#content', null, $('body'));
-const judul = create('h2', 'Cv saya.html', contents);
+const header = create('div.header','',contents);
+const topBar = create('div.topbar','',header);
+const logo = create('div.logo','',topBar, {aria-hidden: 'true'});
+const img = create('img','', logo, { src: 'assets/foto.jpg' });
 const biodata = [
   ['Nama','Yudi'],
   ['Alamat','Kp Tangsi RT 01/01 Mancak'],
@@ -38,4 +41,3 @@ biodata.forEach(([label, nilai]) => {
   create('span',label, box);
   create('span',' : '+ nilai, box);
 });
-const a = create('a','google',contents,{href: 'google.com'});
