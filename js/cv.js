@@ -14,7 +14,7 @@ const create = (str, text = '', parent = '') => {
     if (attr.startsWith('#')) el.id = attr.slice(1);
     if (attr.startsWith('.')) el.classList.add(attr.slice(1));
   });
-  if (text) el.append(text);
+  if (text !==null && text !== '') el.append(text);
   if (parent) {
     const target = 'length' in parent ? parent[0] : parent;
     if (target) target.append(el);
