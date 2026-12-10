@@ -27,8 +27,8 @@ const create = (str, text = '', parent = '', props = {}) => {
 const contents = create('div.content#content', null, $('body'));
 const header = create('div.header','',contents);
 const topBar = create('div.topbar','',header);
-const logo = create('div.logo','',topBar, {alt: 'Foto profile'});
-const img = create('img','', logo, { src: 'assets/foto.jpg' });
+const logo = create('div.logo','',topBar);
+create('div.foto-bg','', logo, {alt: 'photo profile'} );
 const biodata = [
   ['Nama','Yudi'],
   ['Alamat','Kp Tangsi RT 01/01 Mancak'],
